@@ -28,7 +28,7 @@ cd speed_test
 Базовый запуск:
 
 ```bash
-python speed_test.py "https://speed.hetzner.de/100MB.bin"
+python speed_test.py "https://ash-speed.hetzner.com/100MB.bin"
 ```
 
 По умолчанию скрипт выполнит 10 запросов с тайм-аутом 60 секунд.
@@ -56,7 +56,7 @@ python speed_test.py URL [OPTIONS]
 Пример:
 
 ```bash
-python speed_test.py "https://speed.hetzner.de/100MB.bin" -n 5
+python speed_test.py "https://ash-speed.hetzner.com/100MB.bin" -n 5
 ```
 
 ### `-t`, `--timeout`
@@ -72,13 +72,13 @@ python speed_test.py "https://speed.hetzner.de/100MB.bin" -n 5
 Пример:
 
 ```bash
-python speed_test.py "https://speed.hetzner.de/100MB.bin" -t 120
+python speed_test.py "https://ash-speed.hetzner.com/100MB.bin" -t 120
 ```
 
 ### Комбинированный пример
 
 ```bash
-python speed_test.py "https://speed.hetzner.de/100MB.bin" -n 5 -t 120
+python speed_test.py "https://ash-speed.hetzner.com/100MB.bin" -n 5 -t 120
 ```
 
 ## Пример вывода
